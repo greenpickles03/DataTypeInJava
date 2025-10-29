@@ -8,16 +8,16 @@ project-root/
 ├── pom.xml
 ├── README.md
 ├── src/
-│   ├── main/
-│   │   ├── java/
-│   │   │   └── org/
-│   │   │       └── datatype/
-│   │   │           ├── Main.java
-│   │   │           ├── Person.java
-│   │   │           └── Level.java
-│   └── resources/
-│
+│   └── main/
+│       ├── java/
+│       │   └── org/
+│       │       └── datatype/
+│       │           ├── Main.java
+│       │           ├── Person.java
+│       │           └── Level.java
+│       └── resources/
 └── target/
+
 
 ## Features
 
