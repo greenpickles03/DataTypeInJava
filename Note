@@ -1,0 +1,20 @@
+// Primitive Data Types is stored simple value (not object)
+there is 8 primitive data types in Java
+
+byte - 1 byte (8 bits) - whole numbers from -128 to 127
+short - 2 bytes (16 bits) - whole numbers from -32,768 to 32,767
+int - 4 bytes (32 bits) - whole numbers from -2,147,483,648 to 2,147,483,647
+long - 8 bytes (64 bits) - whole numbers from -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807
+float - 4 bytes (32 bits) - fractional numbers, single-precision, up to 7 decimal digits
+double - 8 bytes (64 bits) - fractional numbers, double-precision, up to 15 decimal digits
+char - 2 bytes (16 bits) - single 16-bit Unicode character, from '\u0000' (0) to '\uffff' (65,535)
+boolean - 1 bit - true or false
+
+// Non - Primitive or Reference Data Types is stored complex value (object)
+There is only one non-primitive data type in Java
+Example
+String - a sequence of characters, used to represent text
+Array - a collection of elements of the same type, stored in a contiguous block of memory
+Class - a blueprint for creating objects, defining properties and behaviors
+Interface - a contract that defines a set of methods that a class must implement
+Enum - a special data type that represents a fixed set of constants
