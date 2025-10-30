@@ -3,7 +3,7 @@
 This project demonstrates the use of primitive and non-primitive data types in Java. It includes examples of how to define and use these data types, as well as how to work with classes, enums, and arrays.
 
 ## Project Structure
-
+````
 project-root/
 ├── pom.xml
 ├── README.md
@@ -17,7 +17,7 @@ project-root/
 │       │           └── Level.java
 │       └── resources/
 └── target/
-
+````
 
 
 ## Features
